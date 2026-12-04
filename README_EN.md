@@ -4,7 +4,7 @@
 
 A training project in Excel: 5,000 online store orders from January–February 2026 taken from a raw export to an interactive dashboard with KPI cards, charts and slicers. The calculations are done with formulas in Excel tables and with pivot tables.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## What is in the file
 
