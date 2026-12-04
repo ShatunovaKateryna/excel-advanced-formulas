@@ -48,7 +48,7 @@ The share of late orders differs a lot by region: West 74%, East 65%, South 57%,
 
 ## About the data
 
-The dataset is a training one and, judging by its distributions, generated: quantity, price, discount, delivery time and rating are all uniformly distributed. For example, the average customer rating is the same (2.97) for on-time and late orders, which does not happen in a real store. So the project shows Excel work rather than real business patterns. Analysis on real data is in my [olist-sql-audit](https://github.com/ShatunovaKateryna/olist-sql-audit) and [olist-bi-dashboard](https://github.com/ShatunovaKateryna/olist-bi-dashboard) projects.
+The dataset is a training one and synthetic generated: quantity, price, discount, delivery time and rating are all uniformly distributed. For example, the average customer rating is the same (2.97) for on-time and late orders, which does not happen in a real store. So the project shows Excel work rather than real business patterns. Analysis on real data is in my [olist-sql-audit](https://github.com/ShatunovaKateryna/olist-sql-audit) and [olist-bi-dashboard](https://github.com/ShatunovaKateryna/olist-bi-dashboard) projects.
 
 ## How to open
 
